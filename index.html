@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PAK MC Minecraft & Discord Hub</title>
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="logo">PAK MC</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#server">Server</a></li>
+      <li><a href="#leaderboard">Leaderboard</a></li>
+      <li><a href="#staff">Staff</a></li>
+      <li><a href="#social">Social</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <header id="home" class="hero">
+    <h1>Welcome to PAK MC</h1>
+    <p>Join our epic Minecraft adventures and stay connected on Discord!</p>
+    <div class="hero-buttons">
+      <button onclick="copyIP()">Copy Server IP</button>
+      <a href="#server" class="btn-outline">Server Details</a>
+    </div>
+  </header>
+
+  <section id="server" class="server-details">
+    <h2>Server Details</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Minecraft IP</h3>
+        <p id="ip-text">pak.hbmc.net:19134</p>
+      </div>
+      <div class="card">
+        <h3>Discord Invite</h3>
+        <p><a href="https://discord.gg/y57M2W2mbe" target="_blank">PAK MC</a></p>
+      </div>
+      <div class="card">
+        <h3>YouTube Channel</h3>
+        <p><a href="https://youtube.com/@gamingwithyt133" target="_blank">Shadow Gamer YT</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="leaderboard" class="leaderboard">
+    <h2>Ranks</h2>
+    <P>If you need to Buy Ranks Contact Me On Discord id : maltshah </P>
+    <table>
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>Prices</th>
+          <th>Discounts</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>HERO</td>
+          <td>50</td>
+          <td>No Discount</td>
+        </tr>
+        <tr>
+          <td>KILLERS</td>
+          <td>70</td>
+          <td>2%</td>
+        </tr>
+        <tr>
+          <td>DEADLIEST</td>
+          <td>100</td>
+          <td>5%</td>
+        </tr>
+        <tr>
+          <td>VIP</td>
+          <td>200</td>
+          <td>10%</td>
+        </tr>
+        <tr>
+          <td>IMMORTAL</td>
+          <td>300</td>
+          <td>15%</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="roles">
+      <div class="role-card owner">
+        <h4>Owner</h4>
+        <p>Shadow Gamer YT</p>
+      </div>
+      <div class="role-card mod">
+        <h4>Co-Owner</h4>
+        <p>TD_SPIDER_1
+        </p>
+      </div>
+      <div class="role-card admin">
+        <h4>Senior Admin</h4>
+        <p>ᐯɪᴘ亗Ｈ么ＤＩ
+        </p>
+      </div>
+      <div class="role-card admin">
+        <h4>Junior Admin</h4>
+        <p>SENPAI ✘ PRIME_HAMMAD
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="staff" class="staff">
+    <h2>Meet the Team</h2>
+    <div class="staff-grid">
+      <div class="staff-member">
+        <img src="c:\Users\Sameer\Downloads\shadowyt.png" alt="Owner">
+        <h4>IShowRonaldo</h4>
+        <p>Lead Builder & Founder</p>
+      </div>
+      <div class="staff-member">
+        <img src="avatar-admin1.png" alt="Admin">
+        <h4>TD_SPIDER_1</h4>
+        <p>Admin & Plugin Master</p>
+      </div>
+      <div class="staff-member">
+        <img src="avatar-mod1.png" alt="Moderator">
+        <h4>HADI_GAMERZPAK</h4>
+        <p>Community Moderator</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="social" class="social">
+    <h2>Stay Connected</h2>
+    <div class="social-buttons">
+      <a href="https://youtube.com/@gamingwithyt133" target="_blank">YouTube</a>
+      <a href="https://www.tiktok.com/@call_me_shamu1" target="_blank">TikTok</a>
+      <a href="https://discord.gg/y57M2W2mbe" target="_blank">Discord</a>
+    </div>
+  </section>
+
+  <script>
+    // Copy Server IP to clipboard
+    function copyIP() {
+      const ipText = document.getElementById('ip-text').innerText;
+      navigator.clipboard.writeText(ipText).then(() => {
+        alert('Server IP copied: ' + ipText);
+      });
+    }
+
+    // Hamburger menu toggle
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+  </script>
+  <!-- …your existing content… -->
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>&copy; 2025 PAK MC. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
